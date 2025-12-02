@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Submit a Recommendation</title>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/site.js" defer></script>
+</head>
+
+<body>
+    <a href="#main" class="skip-link">Skip to Main</a>
+    <header>
+        <h1>Submit a Recommendation</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="movies.html">Movies</a>
+        <a href="form.html" class="active">Forum</a>
+        <a href="404.html">Under Construction</a>
+    </nav>
+
+    <div class="form-wrapper" id="main">
+        <div class="form-column">
+            <div class="form-container">
+                <form id="suggestionForm">
+
+                    <label for="mediaType">Is this a book or a movie?</label>
+                    <select id="mediaType" name="mediaType" required>
+                        <option value="">-- Choose one --</option>
+                        <option value="Movie">Movie</option>
+                        <option value="Book">Book</option>
+                    </select>
+
+                    <label for="title">Title</label>
+                    <input type="text" id="title" name="title" required />
+
+                    <label for="creator">Director or Author</label>
+                    <input type="text" id="creator" name="creator" required />
+
+                    <label for="year">Year</label>
+                    <input type="number" id="year" name="year" min="0" max="2100" required />
+
+                    <label for="genres">Genres (comma-separated)</label>
+                    <input type="text" id="genres" name="genres" placeholder="Sci-fi, Drama, etc." />
+
+                    <label for="why">Why do you recommend it?</label>
+                    <textarea id="why" name="why" rows="4" required></textarea>
+
+                    <button type="submit">Submit Recommendation</button>
+                </form>
+
+                <div id="responseMessage"></div>
+            </div>
+        </div>
+
+        <div class="submissions-column">
+            <h2 class="submissions-title">Submissions</h2>
+            <div id="submissions">
+                <div class="submission-item">
+                    <strong>Mistborn: The Final Empire</strong> (2006)<br>
+                    <em>Book</em> • Brandon Sanderson<br>
+                    <small>Genres: Fantasy</small><br>
+                    <p>"If a physics problem and a fantasy heist had a baby — tight systems, clever twists, and it’s
+                        ridiculously satisfying when all the pieces click."</p>
+                </div>
+
+                <div class="submission-item">
+                    <strong>Arrival</strong> (2016)<br>
+                    <em>Movie</em> • Denis Villeneuve<br>
+                    <small>Genres: Science Fiction, Drama</small><br>
+                    <p>"Makes you rethink how many weird assumptions we make every day, and shows empathy and
+                        observation are basically superpowers, even with aliens."</p>
+                </div>
+
+                <div class="submission-item">
+                    <strong>The Count of Monte Cristo</strong> (1846)<br>
+                    <em>Book</em> • Ursula K. Le Guin<br>
+                    <small>Genres: Science Fiction, Philosophy</small><br>
+                    <p>"It’s a slow burn revenge saga that feels like watching someone debug life with patience,
+                        pettiness, and pure dramatic flair."</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© <span id="year"></span> STEM Media Recs — Built with HTML &amp; CSS</p>
+    </footer>
+    <script>
+        window.addEventListener("DOMContentLoaded", () => {
+            document.getElementById("year").textContent = new Date().getFullYear();
+        });
+    </script>
+</body>
+
+</html>

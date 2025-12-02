@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ashley's Recommendations for UMSI</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/site.js" defer></script>
+</head>
+
+<body>
+    <a href="#main" class="skip-link">Skip to Main</a>
+    <header>
+        <h1>Books & Movie Recommendations for STEM Students</h1>
+        <p>Your hub for inspiring and educational STEM-related media.</p>
+    </header>
+
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="books.html">Books</a>
+        <a href="movies.html">Movies</a>
+        <a href="form.html">Forum</a>
+        <a href="404.html">Under Construction</a>
+    </nav>
+
+
+
+    <div class="container" id="main">
+        <h2>About This Site</h2>
+        <p class="page-description">Built by a student who believes innovation needs both logic and story. Consider this
+            your cozy corner of the internet — part study break, part inspiration station. This site exists for that
+            moment when you're three espresso shots deep and suddenly understand a tech concept because of a film scene.
+            Whether you're here for sci-fi visions like Minority Report or classic late-night reads like Frankenstein, I
+            hope these picks spark ideas, fuel curiosity, and make learning feel a little more human (and a lot more
+            fun).</p>
+
+        <div class="bookstore-gallery">
+            <figure class="bookstore-figure">
+                <img src="images/bookstore1.jpg" alt="Open Books located in Chicago"
+                    class="bookstore-img lightbox-trigger" data-lightbox-src="images/bookstore1.jpg"
+                    data-lightbox-alt="Open Books located in Chicago">
+                <figcaption>Open Books located in Chicago</figcaption>
+            </figure>
+            <figure class="bookstore-figure">
+                <img src="images/bookstore2.jpg" alt="Dawn Treader Book Shop located in Ann Arbor"
+                    class="bookstore-img lightbox-trigger" data-lightbox-src="images/bookstore2.jpg"
+                    data-lightbox-alt="Dawn Treader Book Shop located in Ann Arbor">
+                <figcaption>Dawn Treader Book Shop<br>located in Ann Arbor</figcaption>
+            </figure>
+            <figure class="bookstore-figure">
+                <img src="images/bookstore3.jpg" alt="Winder Binder located in Chattanooga"
+                    class="bookstore-img lightbox-trigger" data-lightbox-src="images/bookstore3.jpg"
+                    data-lightbox-alt="Winder Binder located in Chattanooga">
+                <figcaption>Winder Binder located in Chattanooga</figcaption>
+            </figure>
+        </div>
+
+        <div id="lightboxModal" class="lightbox-modal">
+            <div class="lightbox-overlay"></div>
+            <div class="lightbox-content">
+                <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+
+                <div class="lightbox-card">
+                    <img id="lightboxImage" src="" alt="">
+                    <p id="lightboxCaption" class="lightbox-caption"></p>
+                </div>
+
+                <div class="lightbox-nav">
+                    <button class="lightbox-prev" aria-label="Previous image">&#10094;</button>
+                    <button class="lightbox-next" aria-label="Next image">&#10095;</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© <span id="year"></span> STEM Media Recs — Built with HTML &amp; CSS</p>
+    </footer>
+    <script>
+        window.addEventListener("DOMContentLoaded", () => {
+            document.getElementById("year").textContent = new Date().getFullYear();
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page not found — 404</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/site.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Page not found</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="movies.html">Movies</a>
+        <a href="form.html">Forum</a>
+        <a href="404.html" class="active">Under Construction</a>
+    </nav>
+
+    <div class="container">
+        <h2>404 — Page not found</h2>
+        <p class="page-description">Sorry, we couldn't find the page you were looking for. Try returning to the home page or using the navigation to find relevant content.</p>
+
+    </div>
+
+    <footer>
+        <p>© <span id="year"></span> STEM Media Recs — Built with HTML &amp; CSS</p>
+    </footer>
+    <script>
+        window.addEventListener("DOMContentLoaded", () => {
+            document.getElementById("year").textContent = new Date().getFullYear();
+        });
+    </script>
+</body>
+
+</html>
